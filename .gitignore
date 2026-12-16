@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+/build/
+
+# Application data
+geracoes.dat
+
+# IDE and editor temporary files
+*.layout
+*.swp
+*~
+
+# Local files
+/local/
